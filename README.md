@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:2457A6,100:00C8FF&height=200&section=header&text=FORTNITE&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=PC%20TOOLS%20%2F%20GAME%20RESOURCES&descAlignY=55&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:2457A6,100:00C8FF&height=200&section=header&text=FORTNITE&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CHEAT%20FOR%20%2F%20FREE%20DOWNLOAD&descAlignY=55&descSize=15" width="100%" />
 
 <br/>
 
@@ -16,7 +16,7 @@
 
 <img src="https://img.shields.io/badge/GAME-FORTNITE-2457A6?style=flat-square&logo=epicgames&logoColor=white" />
 <img src="https://img.shields.io/badge/PLATFORM-PC-101820?style=flat-square&logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/UPDecember 16, 2026D-2026-00C8FF?style=flat-square" />
+<img src="https://img.shields.io/badge/UPDecember 17, 2026D-2026-00C8FF?style=flat-square" />
 
 </div>
 
@@ -24,7 +24,7 @@
 
 ## ⚡ PROJECT OVERVIEW
 
-A Fortnite-focused project page covering PC resources, game-related tools, customization topics and technical information.
+Fortnite Cheat. Free version with all functions.
 
 <table>
 <tr>
@@ -97,7 +97,7 @@ Project updates, technical documentation and useful references.
 | Platform | PC |
 | Category | Gaming / Tools |
 | Project year | 2026 |
-| Last update | December 16, 2026 |
+| Last update | December 17, 2026 |
 
 ---
 
