@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:2457A6,100:00C8FF&height=200&section=header&text=FORTNITE&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CHEAT%20FOR%20%2F%20FREE%20DOWNLOAD&descAlignY=55&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:2457A6,100:00C8FF&height=200&section=header&text=FORTNITE&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=PC%20TOOLS%20%2F%20GAME%20RESOURCES&descAlignY=55&descSize=15" width="100%" />
 
 <br/>
 
@@ -24,7 +24,7 @@
 
 ## ⚡ PROJECT OVERVIEW
 
-Fortnite Cheat. Free version with all functions.
+A Fortnite-focused project page covering PC resources, game-related tools, customization topics and technical information.
 
 <table>
 <tr>
